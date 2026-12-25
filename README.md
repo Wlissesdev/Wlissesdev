@@ -32,6 +32,13 @@ Desenvolvedor independente com prática em transformar requisitos e ideias em pr
 
 ---
 
+## Currículo e evidências
+
+- [Currículo em português e inglês](./CV.md) — versão-base editável; preencha nome, contato, instituição/ano e nível real de inglês antes de enviar.
+- [Checklist de evidências](./PORTFOLIO_EVIDENCE.md) — demonstrações e testes que faltam validar para cada projeto.
+
+---
+
 ## Projetos em destaque
 
 | Projeto | Problema e solução | Tecnologias |
