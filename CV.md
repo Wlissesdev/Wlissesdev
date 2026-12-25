@@ -64,7 +64,7 @@ Plataforma para alunos e professores com chat e recursos de IA. Movi chamadas de
 ## Idiomas
 
 - Português: nativo.
-- Inglês: [informar nível real — não envie sem preencher].
+- Inglês: intermediário.
 
 ## Evidências
 
@@ -116,7 +116,7 @@ High School Diploma — [School] · [Year]
 ## Languages
 
 - Portuguese: Native.
-- English: [state your actual proficiency].
+- English: Intermediate.
 
 ## Evidence
 
