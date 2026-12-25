@@ -20,6 +20,11 @@ Desenvolvedor independente com prática em transformar requisitos e ideias em pr
 
 **Áreas de atuação:** aplicações SaaS, e-commerce, automações, ferramentas internas, integrações com IA e segurança defensiva de aplicações.
 
+## Idiomas
+
+- Português: nativo.
+- Inglês: intermediário.
+
 ## Stack utilizada nos projetos
 
 **Front-end:** React, Next.js, TypeScript, JavaScript, Vite, Tailwind CSS.
