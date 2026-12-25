@@ -69,6 +69,60 @@ Este documento separa o que existe no código do que precisa ser demonstrado em 
 - [ ] Explicar que o PIN é uma trava de interface, não criptografia do dispositivo.
 - [ ] Manter a atribuição: software contribuído por mim; pesquisa e propriedade da ArteCeb/idealizadores.
 
+## Projetos adicionais revisados nesta rodada
+
+### Visual Agent C
+- [ ] Demonstrar o montador de prompt offline no Android e validar histórico local.
+- [ ] Explicar que não chama GPT-6 nem gera imagens automaticamente.
+- [ ] Testar Service Worker com recursos locais e sem requisições externas durante a captura.
+- [ ] Não apresentar o histórico local como criptografado.
+
+### Nexus Learn
+- [ ] Manter o estado “scaffold” visível até existir autenticação, API e fluxos reais.
+- [ ] Declarar Prisma/backend como proposta enquanto a dependência e o serviço não forem implementados.
+- [ ] Antes de beta, implementar sessões seguras, autorização por objeto e isolamento entre estudantes.
+- [ ] Não inserir registros acadêmicos de teste com dados pessoais reais.
+
+### Reddit DE Videos
+- [ ] Executar unittest e testar um lote pequeno com material próprio/licenciado.
+- [ ] Demonstrar que o TTS atual é gTTS e que a sincronização de legendas é por frase, não palavra.
+- [ ] Registrar a licença/autorização de cada história e do vídeo de fundo.
+- [ ] Não usar contadores decorativos de upvotes como métricas reais; não automatizar scraping/publicação sem autorização.
+
+### A Rua das Casas Novas
+- [ ] Executar compileall e validação estática do notebook Colab.
+- [ ] Fazer render curto em ambiente com Blender/FFmpeg/Modal e inspecionar vídeo e áudio.
+- [ ] Confirmar licenças de narração, vozes, música e imagens.
+- [ ] Manter segredos do Modal/ElevenLabs em secret store; não commitar áudio ou credenciais.
+
+### Parcel Shift
+- [ ] Playtest com pelo menos dois clientes no Roblox Studio.
+- [ ] Testar tentativas de pickup/entrega fora de alcance, repetição de portão, spam de assistência e desconexão.
+- [ ] Verificar lag, mobile, gamepad e respawn.
+- [ ] Documentar que pontuação é de sessão e que persistência DataStore ainda não existe.
+
+### Motion Project
+- [ ] Rodar npm ci e npm run check.
+- [ ] Fazer preview curto e conferir erros de console, safe area e quadro final.
+- [ ] Verificar licença dos assets/fontes usados.
+- [ ] O projeto não é um serviço público de captura de URLs; o renderizador trabalha sobre a cena local.
+
+### MUSA Site (contribuição externa)
+- [ ] Manter atribuição à ArteCeb e aos idealizadores da pesquisa.
+- [ ] Revisar com os responsáveis se os textos públicos de entrevistas/questionários têm consentimento e não identificam participantes.
+- [ ] Não publicar respostas brutas nem dados que permitam reidentificar participantes.
+- [ ] Executar o checker da CSP e confirmar os headers no domínio de produção.
+
+### Flor Cadáver e NutriPlus
+- Conteúdo de promoção de saúde com alegações não comprovadas e/ou falsa aparência de afiliação pública foi desativado no branch atual.
+- [ ] Não reativar checkout ou alegações médicas até haver documentação verificável, revisão responsável e conformidade aplicável.
+- [ ] Confirmar que links de pagamento/campanhas antigas foram encerrados diretamente nos provedores; remover do Git não revoga campanhas externas.
+
+### Mizura
+- O bot foi desativado porque continha credenciais expostas e um fluxo de assinatura para conteúdo adulto.
+- [ ] Revogar o antigo token do Telegram e o token do provedor de pagamento.
+- [ ] Não reutilizar as credenciais nem reativar o fluxo de acesso/venda.
+
 ## Estado conhecido dos pipelines (25 dez 2026)
 - GitHub Actions foi configurado em vários repositórios.
 - Os primeiros jobs terminaram sem executar passos (runner_id 0, zero steps). A repetição também terminou antes de iniciar; isso é um problema de alocação do runner, não uma aprovação nem um resultado de teste.
