@@ -2,140 +2,69 @@
 
 # Wlisses
 
-**Desenvolvedor Full-Stack** · Web apps, SaaS, automações e dados/IA
+**Desenvolvedor de Software · Full-Stack · AI-Assisted Development**
 
-Construo produtos de ponta a ponta — do front-end à infraestrutura — com uso intensivo de IA no processo.
+Construo aplicações web e ferramentas de software de ponta a ponta — interface, APIs, banco de dados, integrações e deploy — usando IA como apoio ao desenvolvimento e mantendo foco em validação, segurança e documentação.
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-fale_comigo-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5599981563369)
 [![GitHub](https://img.shields.io/badge/GitHub-Wlissesdev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Wlissesdev)
 
-📍 Brasil &nbsp;·&nbsp; 🟢 Aberto a oportunidades
-
-🔗 **Demos ao vivo:** [TymerBook](https://saas-barbearia-nine.vercel.app) · [BELLAVIA](https://bellavia-2-0.vercel.app) · [Bela Via](https://bela-via-fashion.vercel.app) · [SAGA](https://saga20-sepia.vercel.app) · [Motion](https://motion-project-neon.vercel.app)
+📍 Brasil · Aberto a oportunidades remotas e projetos compatíveis com minha disponibilidade.
 
 </div>
 
 ---
 
-## 👋 Sobre
+## Sobre
 
-Sou **desenvolvedor full-stack** e gosto de levar uma ideia do zero até um **produto funcionando**: interface, back-end, banco de dados, integrações, automação e deploy.
+Desenvolvedor independente com prática em transformar requisitos e ideias em protótipos e aplicações full-stack. Trabalho com front-end, APIs, persistência de dados, autenticação, integrações externas e ferramentas de IA para acelerar o ciclo de desenvolvimento.
 
-Trabalho com **React/Next.js + TypeScript** no front-end, **Node.js e Python** no back-end, **Supabase / PostgreSQL / MySQL / SQLite** em dados, e deploy em **Vercel / Docker**. Uso **IA como alavanca** no dia a dia — **DeepSeek, Kimi e Nvidia NIM** — para entregar mais rápido sem abrir mão de qualidade.
+**Áreas de atuação:** aplicações SaaS, e-commerce, automações, ferramentas internas, integrações com IA e segurança defensiva de aplicações.
 
-O que eu priorizo em cada projeto: **código legível, documentação clara, testes quando faz sentido, segurança** (autenticação, validação, headers) e **algo que realmente roda**.
+## Stack utilizada nos projetos
 
----
+**Front-end:** React, Next.js, TypeScript, JavaScript, Vite, Tailwind CSS.
 
-## 🎯 O que eu entrego
+**Back-end e dados:** Node.js, Python, Express, Prisma, Supabase, PostgreSQL, MySQL, SQLite, Firebase.
 
-- **SaaS e CRMs completos** — autenticação, dashboards, permissões, gestão e cobrança
-- **E-commerce e landing pages** — catálogo, carrinho, checkout e painel administrativo
-- **Ferramentas de desenvolvedor** — automação, scraping, terminais web e APIs
-- **Dados e IA aplicada** — pipelines, scoring, integração com LLMs e dashboards
-- **Automação de mídia** — geração de vídeo/conteúdo e pipelines 3D
+**IA e automação:** integração com APIs de modelos, Gemini, ferramentas de desenvolvimento assistido por IA, Streamlit, scikit-learn.
+
+**Qualidade e infraestrutura:** Git/GitHub, Vercel, Docker, Playwright, testes automatizados, WebSocket, Tailscale.
 
 ---
 
-## 🧰 Stack
+## Projetos em destaque
 
-**Front-end**
+| Projeto | Problema e solução | Tecnologias |
+|---|---|---|
+| [**TymerBook**](https://github.com/Wlissesdev/saas-barbearia) | SaaS de agendamento e gestão para barbearias, com cadastro de profissionais, agenda e integração com WhatsApp. O código recebeu melhorias em autenticação, sessões, isolamento de tenant e configuração de deploy. | Next.js · TypeScript · Prisma · MySQL |
+| [**Remote Codex**](https://github.com/Wlissesdev/remote-codex) | Protótipo de terminal no navegador com autenticação e acesso remoto privado. O código inclui allowlist de variáveis do shell, auditoria local de eventos e alertas push opcionais. | Node.js · WebSocket · xterm.js · Tailscale |
+| [**Radar Licitações**](https://github.com/Wlissesdev/radar-licitacoes) | Pipeline que coleta dados públicos do PNCP e organiza editais em linguagem mais acessível para MEIs e pequenas empresas. | Python · SQLite · Pydantic |
+| [**Prospector IA**](https://github.com/Wlissesdev/prospector-ia) | CRM local com triagem assistida por IA, evidências, revisão humana, importação CSV e armazenamento local. | Python · Streamlit · SQLite · scikit-learn |
+| [**BELLAVIA**](https://github.com/Wlissesdev/bellavia-2.0) | E-commerce com catálogo, carrinho, painel administrativo e provador virtual por IA. O código recebeu endurecimento de checkout, validação de webhook e políticas de acesso; migrações e secrets ainda precisam ser aplicados no ambiente de produção. | React · TypeScript · Supabase |
+| [**Munik Beauty Hub**](https://github.com/Wlissesdev/munik-beauty-hub) | CRM para salões de beleza com clientes, serviços, produtos, histórico e agenda; inclui políticas de isolamento entre contas. | React · TypeScript · Supabase |
+| [**Shift-Sure / PlantaHoje**](https://github.com/Wlissesdev/shift-sure) | Marketplace de plantões com publicação, candidaturas e aceite transacional. O código recebeu controles de privacidade para perfis e integridade de candidaturas. | React · TypeScript · Supabase |
+| [**SAGA Acadêmico**](https://github.com/Wlissesdev/saga-academico) | Plataforma acadêmica com áreas de aluno e professor, chat e recursos de IA. A integração de IA foi movida para um endpoint server-side com verificação de token e rate limit. | JavaScript · Firebase · Vercel |
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+> **Estado de produção:** código no GitHub, deploy, secrets e migrações de banco são coisas diferentes. Confira os arquivos SECURITY.md de cada projeto para ver o que está implementado e o que ainda depende de configuração ou validação.
 
-**Back-end & Dados**
+## Contribuição em projeto externo
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-**IA, Ferramentas & Infra**
-
-![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square)
-![Kimi](https://img.shields.io/badge/Kimi-000000?style=flat-square)
-![NVIDIA NIM](https://img.shields.io/badge/NVIDIA%20NIM-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+[**MUSA — App e site**](https://github.com/Wlissesdev/musa-app) · Desenvolvimento de software para um projeto de pesquisa da ArteCeb. Minha contribuição é a implementação do aplicativo e do site; a pesquisa, a concepção e a propriedade do projeto pertencem aos idealizadores.
 
 ---
 
-## 📌 Projetos em destaque
+## Segurança e qualidade
 
-| Projeto | O que resolve | Stack | Demo |
-|---|---|---|---|
-| [**TymerBook**](https://github.com/Wlissesdev/saas-barbearia) | SaaS de agendamento e gestão para barbearias e salões — assinaturas, lembretes e WhatsApp | Next.js · Prisma · MySQL | [🌐 abrir](https://saas-barbearia-nine.vercel.app) |
-| [**BELLAVIA**](https://github.com/Wlissesdev/bellavia-2.0) | E-commerce de calças premium com provador virtual por IA, checkout PIX/cartão e painel admin | React · Supabase | [🌐 abrir](https://bellavia-2-0.vercel.app) |
-| [**Remote Codex**](https://github.com/Wlissesdev/remote-codex) | Terminal completo no navegador com autenticação, sessões e acesso remoto seguro | Node.js · WebSocket · xterm | — |
-| [**Radar Licitações**](https://github.com/Wlissesdev/radar-licitacoes) | Pipeline que coleta licitações do PNCP e explica editais em linguagem simples para MEIs | Python · Pydantic | — |
-| [**Parcel Shift**](https://github.com/Wlissesdev/parcelshift) | Jogo Roblox co-op em que a encomenda muda de tamanho, peso e física durante o percurso | Luau · Rojo | — |
-| [**A Rua das Casas Novas**](https://github.com/Wlissesdev/a-rua-das-casas-novas) | Pipeline de produção de uma série de animação 3D, do roteiro ao vídeo final | Blender · Python · Colab GPU | — |
+Tenho trabalhado para tornar segurança parte do desenvolvimento, não apenas uma etapa final. Nos repositórios há exemplos de:
+- autorização por usuário/tenant e políticas Row Level Security;
+- validação de entrada, proteção de sessões e uso de secrets server-side;
+- verificação de webhooks e operações transacionais;
+- logs de auditoria com dados mínimos;
+- testes e workflows de CI preparados para detectar regressões.
 
----
+Esses controles não equivalem a certificação nem garantem ausência de vulnerabilidades. Os projetos ainda precisam de execução completa dos testes, revisão das configurações privadas e validação dos ambientes de produção.
 
-## 🗂️ Outros projetos
+## Contato
 
-| Projeto | Descrição | Stack | Demo |
-|---|---|---|---|
-| [**Prospector IA**](https://github.com/Wlissesdev/prospector-ia) | CRM local de prospecção comercial com IA e revisão humana | Python · Streamlit · scikit-learn | — |
-| [**Munik Beauty Hub**](https://github.com/Wlissesdev/munik-beauty-hub) | CRM completo para salões de beleza (clientes, agenda, estoque, campanhas) | React · Supabase | — |
-| [**PlantaHoje**](https://github.com/Wlissesdev/shift-sure) | Plataforma de troca e substituição de plantões médicos | React · Supabase | — |
-| [**Bela Via**](https://github.com/Wlissesdev/bela-via-fashion) | Loja virtual de moda com design system completo | React · Vite · shadcn/ui | [🌐 abrir](https://bela-via-fashion.vercel.app) |
-| [**AssetSlicer API**](https://github.com/Wlissesdev/assetslicer-api) | API para fatiar spritesheets e remover fundo de imagens | Python · FastAPI · OpenCV | — |
-| [**Page Clone Engine**](https://github.com/Wlissesdev/page-clone-engine) | Clonador de páginas web (desktop/tablet/celular) em Node.js | Node.js · Playwright | — |
-| [**SAGA**](https://github.com/Wlissesdev/saga-academico) | Sistema de Acompanhamento e Gestão Acadêmica | HTML · JS · Firebase | [🌐 abrir](https://saga20-sepia.vercel.app) |
-| [**Nexus Learn**](https://github.com/Wlissesdev/nexus-learn) | Plataforma de aprendizado com gamificação e IA | Next.js · Prisma | — |
-| [**Motion Project**](https://github.com/Wlissesdev/motion-project) | Vídeo 3D low-poly gerado com Three.js e renderizado quadro a quadro | Three.js · Playwright | [🌐 abrir](https://motion-project-neon.vercel.app) |
-| [**Neymar Portfolio**](https://github.com/Wlissesdev/neymar-portfolio) | Portfólio interativo 3D sobre a carreira de Neymar Jr. | React · Three.js | — |
-| [**Reddit DE Videos**](https://github.com/Wlissesdev/reddit-de-videos) | Automação de vídeos verticais estilo Reddit Story (TTS + legendas) | Python · FFmpeg | — |
+Para oportunidades, use a seção de contato do GitHub ou envie uma mensagem privada pelo perfil. Não publico telefone pessoal neste README.
 
----
-
-## 🤝 Contribuições
-
-Projetos institucionais ou de terceiros em que atuo **como desenvolvedor**:
-
-| Projeto | Meu papel | Stack | Demo |
-|---|---|---|---|
-| [**MUSA · App**](https://github.com/Wlissesdev/musa-app) | Desenvolvedor do app (diário digital/PWA offline-first) | JS · PWA | [🌐 abrir](https://musa-app-bice.vercel.app) |
-| [**MUSA · Site**](https://github.com/Wlissesdev/musa-site) | Desenvolvedor do site institucional da pesquisa | HTML · CSS · JS | [🌐 abrir](https://musazip-ten.vercel.app) |
-
-> **Nota de autoria:** o **MUSA** é um projeto de pesquisa da **ArteCeb**. Eu **escrevi o software** (app e site), mas a **ideia, a pesquisa, a coordenação e a propriedade são dos idealizadores** — as pessoas que aparecem na página do projeto. Não sou fundador nem dono.
->
-> 🔗 Site do projeto: [musazip-ten.vercel.app](https://musazip-ten.vercel.app)
-
----
-
-## 📊 GitHub
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Wlissesdev&show_icons=true&hide_border=true&count_private=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Wlissesdev&layout=compact&hide_border=true&theme=tokyonight)
-
-</div>
-
----
-
-## 📫 Contato
-
-- 💬 **WhatsApp:** [falar comigo](https://wa.me/5599981563369)
-- 🐙 **GitHub:** [@Wlissesdev](https://github.com/Wlissesdev)
-
-<div align="center">
-<sub>Construindo produtos com código, cuidado e propósito. 💜</sub>
-</div>
