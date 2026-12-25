@@ -72,6 +72,7 @@ Este documento separa o que existe no código do que precisa ser demonstrado em 
 ## Estado conhecido dos pipelines (25 dez 2026)
 - GitHub Actions foi configurado em vários repositórios.
 - Os primeiros jobs terminaram sem executar passos (runner_id 0, zero steps). A repetição também terminou antes de iniciar; isso é um problema de alocação do runner, não uma aprovação nem um resultado de teste.
-- SAGA tem deploy de produção Vercel READY no commit do workflow de segurança.
-- MUSA tem um deploy de produção iniciado no commit da atualização do Service Worker; precisa confirmar READY.
-- TymerBook, Remote Codex, BELLAVIA, Munik, Shift-Sure, Radar e Prospector ainda não têm evidência de produção/build validada nesta revisão.
+- SAGA tem deploy de produção Vercel READY no commit do workflow de segurança (d0d8df2).
+- MUSA tem deploy de produção Vercel READY no commit da atualização do Service Worker (f6cc140).
+- TymerBook, BELLAVIA, Munik e Shift-Sure estão ligados a projetos Vercel, mas ainda não receberam deploy inicial nesta revisão.
+- Remote Codex, Radar e Prospector são locais/infraestrutura privada e não foram publicados na Vercel.
