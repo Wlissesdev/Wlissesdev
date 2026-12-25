@@ -1,3 +1,8 @@
+## Perfil profissional e idiomas
+
+- Inglês: intermediário (B1) — confirmar o nível com uma autoavaliação ou certificado antes de publicar como proficiência comprovada.
+- Não declarar fluência, certificação ou experiência profissional que não tenha evidência verificável.
+
 
 # Portfólio — plano de evidências verificáveis
 
