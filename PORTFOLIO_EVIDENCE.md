@@ -1,6 +1,6 @@
 ## Perfil profissional e idiomas
 
-- Inglês: intermediário (B1) — confirmar o nível com uma autoavaliação ou certificado antes de publicar como proficiência comprovada.
+- Inglês: intermediário — incluir no currículo sem atribuir nível CEFR ou certificado não informado.
 - Não declarar fluência, certificação ou experiência profissional que não tenha evidência verificável.
 
 
